@@ -1,0 +1,107 @@
+[
+ {
+  "slug": "show-bezman-sheavadtem",
+  "kind": "show",
+  "spotify_id": "0R8OGY0eb6BJSepIApWB0z",
+  "title": "ילדות בהילוך מהיר: תעודת הזהות של דור האלפא",
+  "file": "assets/v1/art/show-bezman-sheavadtem-200.webp",
+  "bytes": 6374,
+  "source_thumbnail": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fa6a34090f8409a8703b765b4"
+ },
+ {
+  "slug": "show-haatid-achshav",
+  "kind": "show",
+  "spotify_id": "5z6OpjaH0Hr7C4mvBXP2QO",
+  "title": "העתיד עכשיו | 03.12.26",
+  "file": "assets/v1/art/show-haatid-achshav-200.webp",
+  "bytes": 3746,
+  "source_thumbnail": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fd52ce285c267f10d0827f031"
+ },
+ {
+  "slug": "show-pashut-ai",
+  "kind": "show",
+  "spotify_id": "3nmpfA2evHKSVvzOnbmb0w",
+  "title": "כיצד בינה מלאכותית יכולה לעזור לנו להיות רציונאליים יותר (או שלא?) 🤔 | פרק 197 עם דן אריאלי",
+  "file": "assets/v1/art/show-pashut-ai-200.webp",
+  "bytes": 2810,
+  "source_thumbnail": "https://image-cdn-ak.spotifycdn.com/image/ab6772ab000015be085048225e4487e816946a1a"
+ },
+ {
+  "slug": "show-mefatchem-mihutz-lakufsa",
+  "kind": "show",
+  "spotify_id": "164c1SI1ramIoG3mEsbR0Y",
+  "title": "פרק 194: מוניטיזציה והכפתור של הכסף | עם רוני ששון דוד",
+  "file": "assets/v1/art/show-mefatchem-mihutz-lakufsa-200.webp",
+  "bytes": 6266,
+  "source_thumbnail": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015be4fc594feb27f22058fc5fd2e"
+ },
+ {
+  "slug": "show-trashtech",
+  "kind": "show",
+  "spotify_id": "0nGv2IY8OATmjMtkJ7eLHG",
+  "title": "למה אנתרופיק עוצרת את המודל הבא? + האם אפשר לנצח את צוקרברג? ",
+  "file": "assets/v1/art/show-trashtech-200.webp",
+  "bytes": 5974,
+  "source_thumbnail": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015bec9aaf908d240678df40562c2"
+ },
+ {
+  "slug": "show-ai-vechaverim",
+  "kind": "show",
+  "spotify_id": "3X64eZDcxx8uaNBX2iUNXm",
+  "title": "פרק 132:התאהבנו במכונה",
+  "file": "assets/v1/art/show-ai-vechaverim-200.webp",
+  "bytes": 6456,
+  "source_thumbnail": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015be8eadae76d0b0ab8a2a84b592"
+ },
+ {
+  "slug": "show-bina-baktana",
+  "kind": "show",
+  "spotify_id": "0NnB7UQUMBjx5n24FDE4Iz",
+  "title": "פרק 51 - אינסטינקט מחוץ לוואטסאפ, קלוד דואט מגיע לישראל",
+  "file": "assets/v1/art/show-bina-baktana-200.webp",
+  "bytes": 3482,
+  "source_thumbnail": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015bea5ba6ac20e56fe01c7689655"
+ },
+ {
+  "slug": "playlist-nesia-leraanana",
+  "kind": "playlist",
+  "file": "assets/v1/art/playlist-nesia-leraanana-200.webp",
+  "bytes": 1642,
+  "source": "generated cover (playlist is private on Spotify)"
+ },
+ {
+  "slug": "playlist-rap-yisraeli",
+  "kind": "playlist",
+  "file": "assets/v1/art/playlist-rap-yisraeli-200.webp",
+  "bytes": 892,
+  "source": "generated cover (playlist is private on Spotify)"
+ },
+ {
+  "slug": "playlist-pop-yam-tichoni",
+  "kind": "playlist",
+  "file": "assets/v1/art/playlist-pop-yam-tichoni-200.webp",
+  "bytes": 1118,
+  "source": "generated cover (playlist is private on Spotify)"
+ },
+ {
+  "slug": "playlist-ragua-laavoda",
+  "kind": "playlist",
+  "file": "assets/v1/art/playlist-ragua-laavoda-200.webp",
+  "bytes": 1120,
+  "source": "generated cover (playlist is private on Spotify)"
+ },
+ {
+  "slug": "playlist-energia",
+  "kind": "playlist",
+  "file": "assets/v1/art/playlist-energia-200.webp",
+  "bytes": 1518,
+  "source": "generated cover (playlist is private on Spotify)"
+ },
+ {
+  "slug": "playlist-mix",
+  "kind": "playlist",
+  "file": "assets/v1/art/playlist-mix-200.webp",
+  "bytes": 1220,
+  "source": "generated cover (playlist is private on Spotify)"
+ }
+]
